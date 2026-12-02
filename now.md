@@ -13,10 +13,10 @@
 ## Right now
 
 - **You're inside [Shiverskull Cave](compendium.md#shiverskull-cave)**, under [Shivering Mountain](compendium.md#shivering-mountain). The [Gilded Treasure Map](compendium.md#gilded-treasure-map) led you here.
-- At the cave mouth, four skeletons and an [iron fern](compendium.md#iron-fern) attacked. You beat them.
-- You met [Viekaska](compendium.md#viekaska) at the cave. She looks like a hardriggan.
+- At the cave mouth, four skeletons and an [iron fern](compendium.md#iron-fern) attacked. You destroyed the skeletons. The iron fern got away.
+- You met [Viekaska](compendium.md#viekaska), a young hardriggan. She says she's the only survivor of the iron fern's attack, and she begged to come along.
 - Inside, you lit torches and found signs of old mining work.
-- In the tunnels you fought two young [shale spitters](compendium.md#shale-spitter). One went down. The other was badly hurt.
+- In the tunnels you killed two young [shale spitters](compendium.md#shale-spitter).
 
 For how you got here, see [The story so far](story.md) or the [History](history.md#shiverskull-cave).
 
@@ -30,7 +30,7 @@ For how you got here, see [The story so far](story.md) or the [History](history.
 | **Dash Snatchum** | Xotlxotl eldamon trainer | Gadsden (Lotusnek), Wankha (Ankhrub), Kippa (Kitopaz) |
 | **Praxon Ravonaar** | Dragon elemental avatar. Lightning | — |
 | **Verdi Calloway** | Bronze dragon eldamon trainer and researcher | Khepri, Echo, Kismet |
-| **Yamaha the Chef** | Bannog rogue, chef, and the "Bunny-Rabbit-Mouse" | — |
+| **Yamaha the Chef** | Bannog rogue, chef, and the "Bunny-Rabbit-Mouse" | Bunnycorn (familiar) |
 
 ---
 
@@ -48,7 +48,6 @@ The royal family of [Rumplank](compendium.md#rumplank) asked you to follow the m
 **You could**
 
 - Make sure the scale has touched the obelisk at the cave mouth.
-- Finish off the shale spitter, or let it go.
 - Keep exploring the cave and the old mining camp.
 - Ask Viekaska what she knows about the cave.
 
@@ -68,6 +67,5 @@ Notable gear, by who holds it. Check your own sheet for the rest.
 ## Reminders
 
 - **Level schedule** (from the GM): level 4 at the end of Chapter 4, level 5 at the end of Chapter 5, and one level per chapter after that.
-- **Hero Points** reset to 1 at the start of each session. The GM adds more during play.
 - **Two out, no game.** If two players can't make it, the session is off.
 - **Questions about the isles:** ask the GM what your character knows. Indigo Isles Geography Lore covers places, Sailing Lore covers ships and the sea, and Society covers people and history.

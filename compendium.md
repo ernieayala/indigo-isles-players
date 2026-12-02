@@ -30,11 +30,11 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 ## B
 
 ### Batarsi
-**In short:** An outcast galtzagorri toymaker who stole the gentle whistler. You got it back from his tower.
-**Type:** Person. An outcast from [Jakapo Town](#jakapo-town) who fled in shame and set up a workshop in an old wizard's [tower](#toymakers-tower). He builds cruel toys and constructs. He stole the [gentle whistler](#gentle-whistler). You got it back from his tower.
+**In short:** An outcast galtzagorri toymaker who stole the gentle whistler. You killed him and took it back.
+**Type:** Person. An outcast from [Jakapo Town](#jakapo-town) who fled in shame and set up a workshop in an old wizard's [tower](#toymakers-tower). He built cruel toys and constructs. He stole the [gentle whistler](#gentle-whistler). **Dead.** You killed him and took the whistler.
 **Seen in:** [Jakapo Town](history.md#jakapo-town), [Batarsi's tower](history.md#batarsis-tower).
 
-### Blood mouse
+### Blood mouse <span class="gm-mark" title="Above book: 1 of the 3 was elite (book: all 3 weak)"></span>
 **Type:** Creature. A jungle rodent of Goldcrop Island. Many g'mayuns eat them. Three attacked during the song at [Aksyanis Amphitheater](#aksyanis-amphitheater).
 **Seen in:** [Aksyanis Amphitheater](history.md#aksyanis-amphitheater).
 
@@ -136,8 +136,8 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 **Seen in:** [Jakapo Town](history.md#jakapo-town), [Aksyanis Amphitheater](history.md#aksyanis-amphitheater).
 
 ### Hook melon
-**In short:** A monstrous plant disguised as a fruit tree. It grabs prey and drags it around. You beat one at the Melon Tree.
-**Type:** Creature. A spindly one-branched "tree" with a torso-sized lump of fleshy fruit. It grabs a victim with its branch, roots itself to them, and steers them around. It also heals itself. You fought one at the [Melon Tree](#melon-tree) and won.
+**In short:** A monstrous plant disguised as a fruit tree. It grabs prey and drags it around. You killed one at the Melon Tree.
+**Type:** Creature. A spindly one-branched "tree" with a torso-sized lump of fleshy fruit. It grabs a victim with its branch, roots itself to them, and steers them around. It also heals itself. You killed one at the [Melon Tree](#melon-tree).
 **Seen in:** [The Melon Tree](history.md#the-melon-tree).
 
 [↑ A–Z](#az)
@@ -146,13 +146,18 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 
 ## I
 
+### Ignatius Barkley
+**In short:** A leshy you pulled out of a snake pit in the Writhing Swamp. He traveled with you for a while.
+**Type:** Person. A leshy whose body burns. You found him stripped of his gear in a snake pit in the [Writhing Swamp](#writhing-swamp), holding the snakes off with his thorny branches. You got him out, and he traveled with you for a short time.
+**Seen in:** [The Writhing Swamp](history.md#the-writhing-swamp).
+
 ### Iron Eels
 **In short:** A nasty pirate gang from the Claw Quarter, led by Melar Kan. You raided their hideout.
 **Type:** People. One of Rumplank's pirate gangs, with a hideout in an old distillery near Ironsalt Cove in the [Claw Quarter](#claw-quarter). They were after Poppy's treasure too. You fought through their crew and beat their captain, [Melar Kan](#melar-kan).
 **Seen in:** [The Iron Eels' hideout](history.md#the-iron-eels-hideout).
 
-### Iron fern
-**Type:** Creature. A fern with razor-edged leaves that creeps up on prey and releases clouds of spores. One attacked you at the mouth of [Shiverskull Cave](#shiverskull-cave). You destroyed it.
+### Iron fern <span class="gm-mark" title="Above book: elite (book: normal, Creature 2)"></span>
+**Type:** Creature. A fern with razor-edged leaves that creeps up on prey and releases clouds of spores. One attacked you at the mouth of [Shiverskull Cave](#shiverskull-cave). **It got away.**
 **Seen in:** [Shiverskull Cave](history.md#shiverskull-cave).
 
 [↑ A–Z](#az)
@@ -209,7 +214,7 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 **Type:** Person. A squat old orpok martial-arts master in white robes. He drills his students on whatever Rumplank beach he likes. You sparred with two of them, the [Flying Pig Disciples](#flying-pig-disciples).
 **Seen in:** [Running around Rumplank](history.md#running-around-rumplank).
 
-### Melar Kan
+### Melar Kan <span class="gm-mark" title="Above book: elite (book: normal, Creature 1)"></span>
 **Type:** Person. Captain of the [Iron Eels](#iron-eels). A g'mayun pirate who fights with a spiked chain. You beat him in his hideout and took his chain.
 **Seen in:** [The Iron Eels' hideout](history.md#the-iron-eels-hideout).
 
@@ -274,7 +279,7 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 **Seen in:** [The royal audience](history.md#the-royal-audience).
 
 ### Quill & Scroll Academy
-**Type:** Place. A school in Rumplank. You came away from it with scrolls of *mending*, *jump*, and *detect poison*.
+**Type:** Place. A school in Rumplank, run by Headmistress [U'oko](#uoko). You solved her puzzle cube and earned scrolls of *mending*, *jump*, and *detect poison*.
 **Seen in:** [Running around Rumplank](history.md#running-around-rumplank).
 
 [↑ A–Z](#az)
@@ -321,7 +326,7 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 **Seen in:** [The Gasping Gipper](history.md#the-gasping-gipper).
 
 ### Shale spitter
-**Type:** Creature. A creature of the tunnels under [Shivering Mountain](#shivering-mountain) that spits shards of shale. Two young ones attacked you in [Shiverskull Cave](#shiverskull-cave). One went down, and the other was badly hurt.
+**Type:** Creature. A creature of the tunnels under [Shivering Mountain](#shivering-mountain) that spits shards of shale. Two young ones attacked you in [Shiverskull Cave](#shiverskull-cave). You killed both.
 **Seen in:** [Inside the cave](history.md#inside-the-cave).
 
 ### Shivering Mountain
@@ -330,14 +335,14 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 
 ### Shiverskull Cave
 **In short:** The cave under Shivering Mountain with a mouth carved like a snake's jaws. You're inside it now.
-**Type:** Place. The most famous way into [Shivering Mountain](#shivering-mountain). Its entrance is carved like a serpent's open jaws, with the map's last [obelisk](#obelisks) beside it. Skeletons and an [iron fern](#iron-fern) guarded the mouth. Inside are signs of old mining work and tunnels with [shale spitters](#shale-spitter).
+**Type:** Place. The most famous way into [Shivering Mountain](#shivering-mountain). Its entrance is carved like a serpent's open jaws, with the map's last [obelisk](#obelisks) beside it. Skeletons and an [iron fern](#iron-fern) guarded the mouth. You met [Viekaska](#viekaska) there. Inside are signs of old mining work and tunnels with [shale spitters](#shale-spitter).
 **Seen in:** [Shiverskull Cave](history.md#shiverskull-cave), [Inside the cave](history.md#inside-the-cave).
 
-### Springjaw doll
+### Springjaw doll <span class="gm-mark" title="Above book: 1 of the 2 was elite (book: both normal, Creature 1)"></span>
 **Type:** Creature. A clockwork doll in a sailor suit, left on standby aboard the [Gasping Gipper](#gasping-gipper). Two rose and attacked you. You destroyed them.
 **Seen in:** [The Gasping Gipper](history.md#the-gasping-gipper).
 
-### Swarm assassin
+### Swarm assassin <span class="gm-mark" title="Above book: elite (book: normal, Creature 3)"></span>
 **Type:** Creature. A killer made of a swarm. The music at [Aksyanis Amphitheater](#aksyanis-amphitheater) drove it into a rage, and it attacked first. You destroyed it.
 **Seen in:** [Aksyanis Amphitheater](history.md#aksyanis-amphitheater).
 
@@ -352,11 +357,15 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 **Seen in:** [Running around Rumplank](history.md#running-around-rumplank).
 
 ### Thyalodon
-**Type:** Creature. A big, slow, furry beast that galtzagorris herd. One in the [Writhing Swamp](#writhing-swamp) wore the [sapphire scale](#sapphire-scale) on its forehead and lashed out at everyone. You brought it down and took the scale.
+**Type:** Creature. A big, slow, furry beast that galtzagorris herd. One in the [Writhing Swamp](#writhing-swamp) wore the [sapphire scale](#sapphire-scale) on its forehead and lashed out at everyone. You killed it and took the scale.
 **Seen in:** [The Writhing Swamp](history.md#the-writhing-swamp).
 
 ### Toymaker's tower
-**Type:** Place. An old wizard's tower in the jungle near [Jakapo Town](#jakapo-town), where [Batarsi](#batarsi) builds his toys. [Mogadb](#mogadb) guarded it. You searched it top to bottom.
+**Type:** Place. An old wizard's tower in the jungle near [Jakapo Town](#jakapo-town), where [Batarsi](#batarsi) built his toys. [Mogadb](#mogadb) guarded it, and a [toy swarm](#toy-swarm) filled the workshop. You searched it top to bottom.
+**Seen in:** [Batarsi's tower](history.md#batarsis-tower).
+
+### Toy swarm
+**Type:** Creature. Dolls, stuffed animals, and wooden figurines from [Batarsi](#batarsi)'s workshop that tumbled at you as one. You destroyed it.
 **Seen in:** [Batarsi's tower](history.md#batarsis-tower).
 
 [↑ A–Z](#az)
@@ -364,6 +373,10 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 ---
 
 ## U
+
+### U'oko
+**Type:** Person. Headmistress of the [Quill & Scroll Academy](#quill--scroll-academy). You solved her puzzle cube, and she gave you three scrolls.
+**Seen in:** [Running around Rumplank](history.md#running-around-rumplank).
 
 ### Undayo of Stonegulch
 **Type:** Person (history). A kragrak warrior, one of Poppy's [Fortunate Four](#fortunate-four).
@@ -375,12 +388,13 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 
 ## V
 
-### Venomous snakedead
+### Venomous snakedead <span class="gm-mark" title="Above book: the Writhing Swamp one was elite (book: normal, Creature 2). The Ruined Tower pair matched the book."></span>
 **Type:** Creature. An undead snake creature with a venomous bite. One was tied to a statue in the [Writhing Swamp](#writhing-swamp), and two more attacked at the [Ruined Tower](#ruined-tower). You destroyed all three.
 **Seen in:** [The Writhing Swamp](history.md#the-writhing-swamp), [The Ruined Tower](history.md#the-ruined-tower).
 
 ### Viekaska
-**Type:** Person. Someone who looks like a hardriggan. You met her at the mouth of [Shiverskull Cave](#shiverskull-cave).
+**In short:** A young hardriggan you met at Shiverskull Cave. She says she's the only survivor of the iron fern's attack.
+**Type:** Person. She looks like a young hardriggan in tattered gear. You met her at the mouth of [Shiverskull Cave](#shiverskull-cave). She says she's the only survivor of a band of treasure hunters the [iron fern](#iron-fern) killed, and she begged to come along with you.
 **Seen in:** [Shiverskull Cave](history.md#shiverskull-cave).
 
 [↑ A–Z](#az)
@@ -389,7 +403,7 @@ The people, places, creatures, and things your characters know about, A to Z. Ea
 
 ## W
 
-### Wispy wayfarer
+### Wispy wayfarer <span class="gm-mark" title="Above book: elite (book: normal, Creature 2)"></span>
 **Type:** Creature. A ghost that looks like a ragged sheet. The [Gasping Gipper](#gasping-gipper)'s captain became one and haunted the hold. You destroyed it.
 **Seen in:** [The Gasping Gipper](history.md#the-gasping-gipper).
 

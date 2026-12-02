@@ -41,6 +41,10 @@
     /* A dotted underline marks a link that shows a short summary on hover or keyboard focus. */
     .doc a.tip-link { @apply decoration-dotted underline-offset-4; }
     #term-tip { @apply fixed z-30 max-w-xs p-3 text-sm leading-snug shadow-lg pointer-events-none; background: var(--color-neutral); color: var(--color-neutral-content); border-radius: var(--radius-box); }
+    /* A faint mark on a creature the table ran above its printed stats. The glyph is CSS content, so
+       heading anchors, tooltips and Listen ignore it; the title says what changed. */
+    .gm-mark { cursor: help; }
+    .gm-mark::after { content: "◆"; font-size: 0.5em; vertical-align: super; margin-left: 0.3em; opacity: 0.35; }
     .site-footer { @apply max-w-3xl mt-16 pt-4 border-t text-sm space-y-2; border-color: var(--color-base-300); opacity: 0.8; }
   </style>
   <style>

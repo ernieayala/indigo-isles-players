@@ -11,9 +11,8 @@
 | | Count |
 |---|---|
 | Played | 10 (5/12, 6/2, 6/9, 7/28, 8/11, 8/18, 9/15, 9/29, 10/27, 11/10) |
-| Probably played | 1 (9/22) |
-| Cancelled | 22 |
-| Played since session 1 (5/12) | 11 of 30, about 1 in 3 |
+| Cancelled | 23 |
+| Played since session 1 (5/12) | 10 of 30, 1 in 3 |
 
 House rule: two absences cancel the game. So most player cancellations are shared by two people.
 
@@ -120,7 +119,7 @@ House rule: two absences cancel the game. So most player cancellations are share
 ## Not on record
 
 - **8/25:** The messages before 7:39 PM.
-- **9/22:** Whether it was played. Nobody explored a new map that night.
+- **9/22:** Not played, but nobody posted why. It isn't counted against anyone.
 - **7/28:** Whether Stephen played.
 
 [↑ Back to top](#attendance)

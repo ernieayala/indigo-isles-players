@@ -42,7 +42,7 @@ Everything your characters have done, in order. Each chapter opens with a short 
 ### Running around Rumplank
 
 - At the [Temple of Many Colors](compendium.md#temple-of-many-colors), acolytes brought up rough lava-rock statues, and [Prismatic Colvi](compendium.md#prismatic-colvi) asked which gods they showed. You named enough of them that he rewarded you with four bludgeoning weapons and a +1 weapon from the temple's armory.
-- At the [Quill & Scroll Academy](compendium.md#quill--scroll-academy), you came away with three scrolls: *mending*, *jump*, and *detect poison*.
+- At the [Quill & Scroll Academy](compendium.md#quill--scroll-academy), you solved Headmistress [U'oko](compendium.md#uoko)'s puzzle cube. She rewarded you with three scrolls: *mending*, *jump*, and *detect poison*.
 - On a Rumplank beach, you sparred bare-handed with two of [Master Olo](compendium.md#master-olo)'s students, the [Flying Pig Disciples](compendium.md#flying-pig-disciples), and beat them both.
 - The trail of the stolen half led to the [Iron Eels](compendium.md#iron-eels).
 
@@ -69,7 +69,8 @@ Everything your characters have done, in order. Each chapter opens with a short 
 - The swamp is miles of salty muck full of snakes, with old stone ruins at its heart.
 - [Leshy husks](compendium.md#leshy-husk), rotten plant folk, held the ruins with two skeletons. You destroyed them.
 - A [venomous snakedead](compendium.md#venomous-snakedead) was tied to a shattered statue there. You destroyed it.
-- On a stone altar, husks had a [thyalodon](compendium.md#thyalodon) with a glowing blue ornament on its forehead: the [sapphire scale](compendium.md#sapphire-scale). The thyalodon lashed out at everyone. You brought it down and took the scale.
+- In a snake pit, you found [Ignatius Barkley](compendium.md#ignatius-barkley), a leshy whose body burns, stripped of his gear. You got him out, and he traveled with you for a short time.
+- On a stone altar, husks had a [thyalodon](compendium.md#thyalodon) with a glowing blue ornament on its forehead: the [sapphire scale](compendium.md#sapphire-scale). The thyalodon lashed out at everyone. You killed it and took the scale.
 
 ### Joining the map
 
@@ -99,8 +100,10 @@ Everything your characters have done, in order. Each chapter opens with a short 
 
 - Batarsi's [tower](compendium.md#toymakers-tower) stands in the jungle, cluttered with dolls, cogs, and half-built toys.
 - [Mogadb](compendium.md#mogadb), a sack stuffed with vermin, guarded the foyer. You destroyed it.
+- In his workshop, a [swarm of toys](compendium.md#toy-swarm) tumbled at you as one. You destroyed it.
+- You killed [Batarsi](compendium.md#batarsi).
 - You searched the tower and found a buckler, a hat of disguise, a feather step stone, a moderate acid flask, an onyx dog wondrous figurine, a levered crowbar, and a hat of the magi.
-- You came away with the gentle whistler.
+- You took the gentle whistler.
 
 ### Aksyanis Amphitheater
 
@@ -122,7 +125,7 @@ Everything your characters have done, in order. Each chapter opens with a short 
 ### The Melon Tree
 
 - A spindly, one-branched "tree" stood next to the obelisk, with a torso-sized lump of fleshy fruit hanging from it and bones all around. It was a [hook melon](compendium.md#hook-melon).
-- It grabbed Björn and later Yamaha, and hit hard. Yamaha was left bleeding. You fought it and won.
+- It grabbed Björn and later Yamaha, and hit hard. Yamaha was left bleeding. You killed it.
 
 [↑ Back to top](#history)
 
@@ -135,14 +138,14 @@ Everything your characters have done, in order. Each chapter opens with a short 
 ### Shiverskull Cave
 
 - **You reached level 3.**
-- Bones in the bloody grass at the cave mouth rose as four skeletons with daggers. An [iron fern](compendium.md#iron-fern) crept up while you fought them and sprayed spores. You destroyed them all.
-- You met [Viekaska](compendium.md#viekaska) at the cave. She looks like a hardriggan.
+- Bones in the bloody grass at the cave mouth rose as four skeletons with daggers. An [iron fern](compendium.md#iron-fern) crept up while you fought them and sprayed spores. You destroyed the skeletons. The iron fern got away.
+- You met [Viekaska](compendium.md#viekaska) at the cave. She looks like a young hardriggan. She says she's the only survivor of a band of treasure hunters the iron fern killed, and she begged to come along with you.
 
 ### Inside the cave
 
 - You lit torches and went in.
 - You found signs of old mining work.
-- In the tunnels, two young [shale spitters](compendium.md#shale-spitter) attacked, spitting shards of shale. One went down. The other was badly hurt.
+- In the tunnels, two young [shale spitters](compendium.md#shale-spitter) attacked, spitting shards of shale. You killed both.
 - **This is where the story stands.** See [Where we are now](now.md).
 
 [↑ Back to top](#history)
@@ -151,18 +154,15 @@ Everything your characters have done, in order. Each chapter opens with a short 
 
 ## Session dates
 
-Two sessions aren't matched to a scene.
-
 | Date | What you did |
 |---|---|
 | May 12, 2026 | The royal audience, the Temple of Many Colors |
 | June 2, 2026 | Sparring with Master Olo's students |
-| June 9, 2026 | Not recorded |
+| June 9, 2026 | The Iron Eels' hideout |
 | July 28, 2026 | Level 2, then out of Rumplank toward the Gipper and the swamp |
 | August 11, 2026 | The Writhing Swamp and the Gasping Gipper |
 | August 18, 2026 | Jakapo Town: Bolfo, the eyesore, S'matzia seals the map |
 | September 15, 2026 | Batarsi's tower |
-| September 22, 2026 | Not recorded |
 | September 29, 2026 | Aksyanis Amphitheater |
 | October 27, 2026 | The Ruined Tower and the Melon Tree |
 | November 10, 2026 | Shiverskull Cave: the skeletons, the iron fern, Viekaska, the young shale spitters |
