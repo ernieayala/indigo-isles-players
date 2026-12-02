@@ -163,6 +163,7 @@ Everything your characters have done, in order. Each chapter opens with a short 
 | August 11, 2026 | The Writhing Swamp and the Gasping Gipper |
 | August 18, 2026 | Jakapo Town: Bolfo, the eyesore, S'matzia seals the map |
 | September 15, 2026 | Batarsi's tower |
+| September 22, 2026 | More of Batarsi's tower |
 | September 29, 2026 | Aksyanis Amphitheater |
 | October 27, 2026 | The Ruined Tower and the Melon Tree |
 | November 10, 2026 | Shiverskull Cave: the skeletons, the iron fern, Viekaska, the young shale spitters |
